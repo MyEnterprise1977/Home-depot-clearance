@@ -1,22 +1,27 @@
 # Home Depot Clearance Command Center — Store #0568
 
-This is the static-site starter package for the clearance dashboard.
+Live dashboard: https://myenterprise1977.github.io/Home-depot-clearance/
+
+## What is automated
+- GitHub Actions runs a public-source research scan daily at 14:00 UTC (8:00 AM Central Standard Time; 9:00 AM during daylight time).
+- It searches public Google News RSS results for Home Depot clearance, penny-item, Texas/Houston, and Store #0568 mentions.
+- New headlines are added to `deals.json`, with source links and a research-only warning.
+- The dashboard fetches `deals.json` when it loads, so visitors see the shared feed rather than only browser-local imports.
+- The workflow can also be run manually from the repository's **Actions** tab.
+
+## Important accuracy limits
+This is a public-web lead finder, not a Home Depot inventory API. Public sources do not reliably expose every store markdown, live price, SKU/UPC, or on-hand quantity. Automated entries are research leads only. No price, discount, or local availability is inferred. Store #0568 is marked locally confirmed only after credible store-specific evidence is manually obtained and checked.
+
+Penny sightings are kept in their own tab and are not represented as guaranteed register prices. Verify all offers and inventory with the store before traveling.
+
+## Free hosting
+GitHub Pages hosts the static dashboard. GitHub Actions runs the scheduled workflow using the repository's included free allowance, subject to GitHub plan limits and current terms. The repository must remain public for free GitHub Pages on a GitHub Free account.
 
 ## Files
-- `index.html` — dashboard interface.
-- `deals.json` — structured data file. It is intentionally empty; no prices or inventory have been fabricated.
+- `index.html`: dashboard interface, loads shared `deals.json` feed.
+- `deals.json`: shared deal/research-lead data and run history.
+- `scripts/daily_research.py`: public RSS research and JSON updater.
+- `.github/workflows/daily-research.yml`: scheduled and manual workflow.
 
-## Free hosting target
-GitHub Pages can host this static site at no charge for a public repository, subject to GitHub's current free-plan limits and terms.
-
-## Publish with GitHub Pages
-1. Sign in to GitHub and create a new **public** repository, for example `home-depot-clearance-dashboard`.
-2. Upload `index.html`, `deals.json`, and this README to the repository's root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. GitHub will provide the public website URL after deployment.
-
-## Important current limitations
-The supplied dashboard is a front-end prototype. It currently stores imported records in that browser's local storage; it does not yet read `deals.json`, synchronize across devices, crawl Home Depot, verify store inventory, or run a daily data-ingestion job. The JSON file is the intended shared data format for the next integration step.
-
-A scheduled workflow alone cannot reliably discover Home Depot's hidden clearance inventory. A daily research process needs suitable public sources and must label each record as locally confirmed, regional/national lead, or unverified. Store-level availability should only be marked confirmed when supported by current store-specific evidence.
+## Manual run
+Open **Actions → Daily Home Depot clearance research → Run workflow**.
