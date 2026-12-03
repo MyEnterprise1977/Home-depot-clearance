@@ -41,7 +41,8 @@ def walk(obj):
 
 def textval(v):
     if isinstance(v, dict): return v.get("name") or v.get("value") or ""
-    return str(v or "")
+    out=str(v or "").strip()
+    return "" if out.lower() in {"undefined","$undefined","null","none"} else out
 
 def product_record(p, now):
     typ=p.get("@type", [])
@@ -162,7 +163,7 @@ def main():
     combined=penny_items+discovered
     known={x.get("source") for x in previous}
     added=[x for x in combined if x["source"] not in known]
-    existing["items"]=(combined+previous)[:500]
+    existing["items"]=(combined+previous)[:1000]
     status="; ".join(status_parts)
     history=existing.get("history",[])
     history.insert(0,{"date":now,"new_leads":len(added),"products_found":len(combined),"status":status})
