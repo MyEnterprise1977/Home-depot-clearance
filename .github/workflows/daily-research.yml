@@ -1,5 +1,10 @@
 name: Daily Home Depot clearance research
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/daily_research.py"
+      - ".github/workflows/daily-research.yml"
   schedule:
     # 14:00 UTC = 8:00 AM Central Standard Time (9:00 AM during daylight time).
     - cron: "0 14 * * *"
