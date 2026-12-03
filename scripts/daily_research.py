@@ -13,6 +13,7 @@ from html.parser import HTMLParser
 REPO = os.environ["GITHUB_REPOSITORY"]
 PATH = "deals.json"
 CLEARANCE_URL = "https://www.homedepot.com/b/Clearance/N-5yc1vZ1z11adf"
+PENNY_FEED_URL = "https://www.pennyrecon.com/data/items.json"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -104,6 +105,34 @@ def scrape_clearance(now):
             if rec: found[rec["source"]]=rec
     return list(found.values())
 
+
+def fetch_penny_feed(now):
+    req=urllib.request.Request(PENNY_FEED_URL,headers={"User-Agent":"Mozilla/5.0 (compatible; HomeDepotDealRecon/1.0)","Accept":"application/json"})
+    with urllib.request.urlopen(req,timeout=35) as response:
+        payload=json.loads(response.read().decode("utf-8"))
+    found=[]
+    for item in payload if isinstance(payload,list) else []:
+        hd_url=textval(item.get("hdUrl")).strip()
+        if not hd_url.startswith("https://www.homedepot.com/p/"):
+            continue
+        last_seen=textval(item.get("lastSeenAt"))
+        states=item.get("states") if isinstance(item.get("states"),dict) else {}
+        found.append({
+            "type":"penny","name":textval(item.get("name")),"brand":textval(item.get("brand")),
+            "sku":textval(item.get("skuFmt") or item.get("sku")),"upc":textval(item.get("upc")),
+            "model":textval(item.get("modelNumber")),"internet_number":textval(item.get("internetNumber")),
+            "original":item.get("retail"),"price":None,"discount":None,
+            "date":last_seen[:10] if last_seen else "",
+            "report_count":int(item.get("reports") or 0),"states":states,
+            "texas_reports":int(states.get("TX") or 0),
+            "report_tier":textval(item.get("tier")),"likelihood":textval(item.get("likelihood")),
+            "score":item.get("score"),"source_count":item.get("sourceCount"),
+            "verification":"national","source":hd_url,"penny_recon_url":textval(item.get("url")),
+            "image":textval(item.get("imageUrl")),"source_name":"Penny Recon",
+            "notes":"Penny Recon public watchlist record. Its feed provides retail price and report activity, not a current scanned price or confirmation at Store #0568. Verify the exact SKU and register price."
+        })
+    return found
+
 def main():
     import base64
     token=os.environ["GITHUB_TOKEN"]
@@ -112,21 +141,31 @@ def main():
     with urllib.request.urlopen(req,timeout=25) as response: current=json.loads(response.read())
     existing=json.loads(base64.b64decode(current["content"]).decode("utf-8"))
     now=datetime.now(timezone.utc).isoformat()
+    status_parts=[]
+    try:
+        penny_items=fetch_penny_feed(now)
+        status_parts.append(f"Penny Recon feed: {len(penny_items)} products")
+    except Exception as exc:
+        penny_items=[]
+        status_parts.append("Penny Recon feed unavailable: "+str(exc)[:140])
+        print(status_parts[-1])
     try:
         discovered=scrape_clearance(now)
-        status="Completed; Home Depot product-page scan"
+        status_parts.append(f"Home Depot clearance scan: {len(discovered)} products")
     except Exception as exc:
         discovered=[]
-        status="Product scan unavailable: "+str(exc)[:220]
-        print(status)
-    # Purge the old news-article records. Keep only real Home Depot product URLs.
+        status_parts.append("Home Depot scan unavailable: "+str(exc)[:140])
+        print(status_parts[-1])
+    # Replace prior Penny Recon snapshots with the newest feed while preserving separately sourced records.
     previous=existing.get("items",[])
-    previous=[x for x in previous if "homedepot.com/p/" in (x.get("source") or "") and x.get("name")]
+    previous=[x for x in previous if "homedepot.com/p/" in (x.get("source") or "") and x.get("name") and x.get("source_name")!="Penny Recon"]
+    combined=penny_items+discovered
     known={x.get("source") for x in previous}
-    added=[x for x in discovered if x["source"] not in known]
-    existing["items"]=(discovered+previous)[:500]
+    added=[x for x in combined if x["source"] not in known]
+    existing["items"]=(combined+previous)[:500]
+    status="; ".join(status_parts)
     history=existing.get("history",[])
-    history.insert(0,{"date":now,"new_leads":len(added),"products_found":len(discovered),"status":status})
+    history.insert(0,{"date":now,"new_leads":len(added),"products_found":len(combined),"status":status})
     existing["history"]=history[:60]
     existing["last_updated"]=now
     body=json.dumps(existing,indent=2,ensure_ascii=False)+"\n"
