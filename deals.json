@@ -3,7 +3,7 @@
     "number": "0568",
     "address": "20131 N. I-45, Spring, TX 77373"
   },
-  "last_updated": "2026-12-25T14:36:19.934549+00:00",
+  "last_updated": "2026-12-26T14:20:29.450647+00:00",
   "items": [
     {
       "type": "penny",
@@ -2257,7 +2257,7 @@
       "texas_reports": 26,
       "report_tier": "active",
       "likelihood": "high",
-      "score": 0.3,
+      "score": 0.2,
       "source_count": 1,
       "verification": "national",
       "source": "https://www.homedepot.com/p/Milwaukee-800-lb-Capacity-D-Handle-Hand-Truck-HD800P/100030159",
@@ -2306,7 +2306,7 @@
       "texas_reports": 7,
       "report_tier": "active",
       "likelihood": "high",
-      "score": 0.3,
+      "score": 0.2,
       "source_count": 1,
       "verification": "national",
       "source": "https://www.homedepot.com/p/Husky-12000-Lumens-6000-Lumens-Portable-LED-Work-Light-HD12000DIM/316803941",
@@ -2354,7 +2354,7 @@
       "texas_reports": 4,
       "report_tier": "active",
       "likelihood": "high",
-      "score": 0.3,
+      "score": 0.2,
       "source_count": 1,
       "verification": "national",
       "source": "https://www.homedepot.com/p/322097771",
@@ -2410,7 +2410,7 @@
       "texas_reports": 13,
       "report_tier": "active",
       "likelihood": "high",
-      "score": 0.3,
+      "score": 0.2,
       "source_count": 1,
       "verification": "national",
       "source": "https://www.homedepot.com/p/Milwaukee-Packout-19-5-in-W-x-14-7-in-H-x-14-5-in-D-Cabinet-in-Red-1-Piece-48-22-8445/320324795",
@@ -2455,7 +2455,7 @@
       "texas_reports": 6,
       "report_tier": "active",
       "likelihood": "high",
-      "score": 0.2,
+      "score": 0.1,
       "source_count": 1,
       "verification": "national",
       "source": "https://www.homedepot.com/p/316704775",
@@ -2490,7 +2490,7 @@
       "texas_reports": 1,
       "report_tier": "active",
       "likelihood": "high",
-      "score": 0.2,
+      "score": 0.1,
       "source_count": 1,
       "verification": "national",
       "source": "https://www.homedepot.com/p/Hampton-Bay-Chelwood-13-in-Chrome-Selectable-LED-Flush-Mount-IYG8011L-4-CR/314508941",
@@ -2521,7 +2521,7 @@
       "texas_reports": 0,
       "report_tier": "active",
       "likelihood": "high",
-      "score": 0.2,
+      "score": 0.1,
       "source_count": 2,
       "verification": "national",
       "source": "https://www.homedepot.com/p/331965408",
@@ -2557,7 +2557,7 @@
       "texas_reports": 1,
       "report_tier": "fading",
       "likelihood": "high",
-      "score": 0.2,
+      "score": 0.1,
       "source_count": 2,
       "verification": "national",
       "source": "https://www.homedepot.com/p/311411352",
@@ -2589,7 +2589,7 @@
       "texas_reports": 2,
       "report_tier": "active",
       "likelihood": "high",
-      "score": 0.2,
+      "score": 0.1,
       "source_count": 1,
       "verification": "national",
       "source": "https://www.homedepot.com/p/KOHLER-Forte-1-Spray-5-5-in-Single-Wall-Mount-Fixed-Shower-Head-in-Polished-Chrome-K-R10282-E-CP/207024459",
@@ -2798,7 +2798,7 @@
         "OH": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -3372,7 +3372,7 @@
         "FL": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -3469,7 +3469,7 @@
         "OK": 1
       },
       "texas_reports": 1,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -3618,7 +3618,7 @@
         "NC": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -3747,7 +3747,7 @@
         "TX": 1
       },
       "texas_reports": 1,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -3775,7 +3775,7 @@
         "FL": 3
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4609,7 +4609,7 @@
         "FL": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4637,7 +4637,7 @@
         "FL": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4665,7 +4665,7 @@
         "FL": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4693,7 +4693,7 @@
         "FL": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7881,7 +7881,7 @@
         "CO": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7909,7 +7909,7 @@
         "VA": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7937,7 +7937,7 @@
         "ID": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7969,7 +7969,7 @@
         "OH": 1
       },
       "texas_reports": 1,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 2,
@@ -17682,6 +17682,12 @@
     }
   ],
   "history": [
+    {
+      "date": "2026-12-26T14:20:29.450647+00:00",
+      "new_leads": 617,
+      "products_found": 617,
+      "status": "Penny Recon feed: 617 products; Home Depot scan unavailable: HTTP Error 403: Forbidden"
+    },
     {
       "date": "2026-12-25T14:36:19.934549+00:00",
       "new_leads": 617,
