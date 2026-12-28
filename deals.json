@@ -3,36 +3,8 @@
     "number": "0568",
     "address": "20131 N. I-45, Spring, TX 77373"
   },
-  "last_updated": "2026-12-27T14:23:44.454632+00:00",
+  "last_updated": "2026-12-28T14:41:59.833606+00:00",
   "items": [
-    {
-      "type": "penny",
-      "name": "12 in. Rough In 2-Piece 1.1 GPF/1.6 GPF Dual Flush Elongated Toilet in White, Seat Included",
-      "brand": "Glacier Bay",
-      "sku": "215583",
-      "upc": "732291231619",
-      "model": "N2316",
-      "internet_number": "331755742",
-      "original": null,
-      "price": null,
-      "discount": null,
-      "date": "2026-11-16",
-      "report_count": 0,
-      "states": {
-        "GA": 1
-      },
-      "texas_reports": 0,
-      "report_tier": "fading",
-      "likelihood": "low",
-      "score": 0.1,
-      "source_count": 1,
-      "verification": "national",
-      "source": "https://www.homedepot.com/p/Glacier-Bay-12-in-Rough-In-2-Piece-1-1-GPF-1-6-GPF-Dual-Flush-Elongated-Toilet-in-White-Seat-Included-N2316/331755742",
-      "penny_recon_url": "https://www.pennyrecon.com/item/215583/",
-      "image": "https://images.thdstatic.com/productImages/6fe20a93-2ab3-453c-b589-a96123a18b20/svn/white-glacier-bay-two-piece-toilets-n2316-64_1000.jpg",
-      "source_name": "Penny Recon",
-      "notes": "Penny Recon public watchlist record. Its feed provides retail price and report activity, not a current scanned price or confirmation at Store #0568. Verify the exact SKU and register price."
-    },
     {
       "type": "penny",
       "name": "Home Decorators Collection - 30 in Vanity Sedgewood Collection",
@@ -56,6 +28,34 @@
       "source": "https://www.homedepot.com/p/Home-Decorators-Collection-Sedgewood-31-in-Single-Sink-Freestanding-White-Bathroom-Vanity-with-Arctic-Solid-Surface-Top-Assembled-PPLNKWHT30D/306307921",
       "penny_recon_url": "https://www.pennyrecon.com/item/1003619897/",
       "image": "https://images.thdstatic.com/productImages/898c470a-ae36-4120-8cfa-c5670b8845a3/svn/home-decorators-collection-bathroom-vanities-with-tops-pplnkwht30d-64_1000.jpg",
+      "source_name": "Penny Recon",
+      "notes": "Penny Recon public watchlist record. Its feed provides retail price and report activity, not a current scanned price or confirmation at Store #0568. Verify the exact SKU and register price."
+    },
+    {
+      "type": "penny",
+      "name": "12 in. Rough In 2-Piece 1.1 GPF/1.6 GPF Dual Flush Elongated Toilet in White, Seat Included",
+      "brand": "Glacier Bay",
+      "sku": "215583",
+      "upc": "732291231619",
+      "model": "N2316",
+      "internet_number": "331755742",
+      "original": null,
+      "price": null,
+      "discount": null,
+      "date": "2026-11-16",
+      "report_count": 0,
+      "states": {
+        "GA": 1
+      },
+      "texas_reports": 0,
+      "report_tier": "fading",
+      "likelihood": "low",
+      "score": 0,
+      "source_count": 1,
+      "verification": "national",
+      "source": "https://www.homedepot.com/p/Glacier-Bay-12-in-Rough-In-2-Piece-1-1-GPF-1-6-GPF-Dual-Flush-Elongated-Toilet-in-White-Seat-Included-N2316/331755742",
+      "penny_recon_url": "https://www.pennyrecon.com/item/215583/",
+      "image": "https://images.thdstatic.com/productImages/6fe20a93-2ab3-453c-b589-a96123a18b20/svn/white-glacier-bay-two-piece-toilets-n2316-64_1000.jpg",
       "source_name": "Penny Recon",
       "notes": "Penny Recon public watchlist record. Its feed provides retail price and report activity, not a current scanned price or confirmation at Store #0568. Verify the exact SKU and register price."
     },
@@ -2408,7 +2408,7 @@
         "AR": 1
       },
       "texas_reports": 13,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "high",
       "score": 0.1,
       "source_count": 1,
@@ -2668,7 +2668,7 @@
         "TX": 1
       },
       "texas_reports": 1,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -2732,7 +2732,7 @@
         "CA": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -2764,7 +2764,7 @@
         "NY": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -2994,7 +2994,7 @@
         "TX": 1
       },
       "texas_reports": 1,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -3023,7 +3023,7 @@
         "NY": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -3156,7 +3156,7 @@
         "NY": 2
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4206,7 +4206,7 @@
         "TX": 1
       },
       "texas_reports": 1,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4265,7 +4265,7 @@
         "NY": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4335,7 +4335,7 @@
         "PA": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7279,7 +7279,7 @@
         "MA": 1
       },
       "texas_reports": 3,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7308,7 +7308,7 @@
         "CT": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7337,7 +7337,7 @@
         "MA": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7366,7 +7366,7 @@
         "TN": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7395,7 +7395,7 @@
         "OH": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -17682,6 +17682,12 @@
     }
   ],
   "history": [
+    {
+      "date": "2026-12-28T14:41:59.833606+00:00",
+      "new_leads": 617,
+      "products_found": 617,
+      "status": "Penny Recon feed: 617 products; Home Depot scan unavailable: HTTP Error 403: Forbidden"
+    },
     {
       "date": "2026-12-27T14:23:44.454632+00:00",
       "new_leads": 617,
