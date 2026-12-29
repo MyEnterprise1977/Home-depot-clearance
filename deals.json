@@ -3,7 +3,7 @@
     "number": "0568",
     "address": "20131 N. I-45, Spring, TX 77373"
   },
-  "last_updated": "2026-12-28T14:41:59.833606+00:00",
+  "last_updated": "2026-12-29T14:37:35.848925+00:00",
   "items": [
     {
       "type": "penny",
@@ -2255,7 +2255,7 @@
         "OR": 1
       },
       "texas_reports": 26,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "high",
       "score": 0.1,
       "source_count": 1,
@@ -2453,7 +2453,7 @@
         "SC": 1
       },
       "texas_reports": 6,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "high",
       "score": 0.1,
       "source_count": 1,
@@ -2700,7 +2700,7 @@
         "WI": 1
       },
       "texas_reports": 2,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -2936,7 +2936,7 @@
         "NC": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -2965,7 +2965,7 @@
         "NY": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -3281,7 +3281,7 @@
         "CO": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -3310,7 +3310,7 @@
         "CO": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4005,7 +4005,7 @@
         "CO": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4033,7 +4033,7 @@
         "CO": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4093,7 +4093,7 @@
         "WI": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4121,7 +4121,7 @@
         "FL": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -4149,7 +4149,7 @@
         "NY": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7165,7 +7165,7 @@
         "WI": 1
       },
       "texas_reports": 1,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7194,7 +7194,7 @@
         "TX": 1
       },
       "texas_reports": 1,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7222,7 +7222,7 @@
         "CA": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7250,7 +7250,7 @@
         "WA": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -17682,6 +17682,12 @@
     }
   ],
   "history": [
+    {
+      "date": "2026-12-29T14:37:35.848925+00:00",
+      "new_leads": 617,
+      "products_found": 617,
+      "status": "Penny Recon feed: 617 products; Home Depot scan unavailable: HTTP Error 403: Forbidden"
+    },
     {
       "date": "2026-12-28T14:41:59.833606+00:00",
       "new_leads": 617,
