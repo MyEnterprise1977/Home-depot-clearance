@@ -3,8 +3,36 @@
     "number": "0568",
     "address": "20131 N. I-45, Spring, TX 77373"
   },
-  "last_updated": "2026-12-29T14:37:35.848925+00:00",
+  "last_updated": "2026-12-30T14:40:18.096103+00:00",
   "items": [
+    {
+      "type": "penny",
+      "name": "Packout 19.5 in. W x 14.7 in. H x 14.5 in. D Cabinet in Red (1-Piece)",
+      "brand": "Milwaukee",
+      "sku": "1007-712-596",
+      "upc": "",
+      "model": "48-22-8445",
+      "internet_number": "320324795",
+      "original": null,
+      "price": null,
+      "discount": null,
+      "date": "2026-12-29",
+      "report_count": 0,
+      "states": {
+        "OH": 1
+      },
+      "texas_reports": 0,
+      "report_tier": "active",
+      "likelihood": "medium",
+      "score": 20.5,
+      "source_count": 1,
+      "verification": "national",
+      "source": "https://www.homedepot.com/p/Milwaukee-Packout-19-5-in-W-x-14-7-in-H-x-14-5-in-D-Cabinet-in-Red-1-Piece-48-22-8445/320324795",
+      "penny_recon_url": "https://www.pennyrecon.com/item/1007712596/",
+      "image": "https://images.thdstatic.com/productImages/5672961a-4320-42a5-b38b-346d1eb3829b/svn/red-milwaukee-modular-tool-storage-systems-48-22-8445-64_1000.jpg",
+      "source_name": "Penny Recon",
+      "notes": "Penny Recon public watchlist record. Its feed provides retail price and report activity, not a current scanned price or confirmation at Store #0568. Verify the exact SKU and register price."
+    },
     {
       "type": "penny",
       "name": "Home Decorators Collection - 30 in Vanity Sedgewood Collection",
@@ -2304,7 +2332,7 @@
         "OR": 1
       },
       "texas_reports": 7,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "high",
       "score": 0.1,
       "source_count": 1,
@@ -2352,7 +2380,7 @@
         "PA": 1
       },
       "texas_reports": 4,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "high",
       "score": 0.1,
       "source_count": 1,
@@ -2360,62 +2388,6 @@
       "source": "https://www.homedepot.com/p/322097771",
       "penny_recon_url": "https://www.pennyrecon.com/item/1008626687/",
       "image": "https://images.thdstatic.com/productImages/c138d39f-15f5-437e-b25f-23c769c7485a/svn/john-deere-gas-zero-turn-mowers-bg21302-64_400.jpg",
-      "source_name": "Penny Recon",
-      "notes": "Penny Recon public watchlist record. Its feed provides retail price and report activity, not a current scanned price or confirmation at Store #0568. Verify the exact SKU and register price."
-    },
-    {
-      "type": "penny",
-      "name": "Packout 19.5 in. W x 14.7 in. H x 14.5 in. D Cabinet in Red (1-Piece)",
-      "brand": "Milwaukee",
-      "sku": "1007-712-596",
-      "upc": "0045242617593",
-      "model": "48-22-8445",
-      "internet_number": "320324795",
-      "original": 149,
-      "price": null,
-      "discount": null,
-      "date": "2026-12-14",
-      "report_count": 121,
-      "states": {
-        "CA": 25,
-        "MO": 5,
-        "ID": 1,
-        "NJ": 7,
-        "FL": 10,
-        "NV": 3,
-        "KS": 3,
-        "MI": 11,
-        "NY": 3,
-        "TX": 13,
-        "PA": 6,
-        "AL": 2,
-        "CO": 1,
-        "WI": 2,
-        "OR": 1,
-        "CT": 3,
-        "IN": 1,
-        "AZ": 2,
-        "MS": 3,
-        "OH": 2,
-        "IL": 3,
-        "WA": 1,
-        "MA": 2,
-        "OK": 1,
-        "TN": 3,
-        "UT": 1,
-        "NC": 4,
-        "GA": 1,
-        "AR": 1
-      },
-      "texas_reports": 13,
-      "report_tier": "fading",
-      "likelihood": "high",
-      "score": 0.1,
-      "source_count": 1,
-      "verification": "national",
-      "source": "https://www.homedepot.com/p/Milwaukee-Packout-19-5-in-W-x-14-7-in-H-x-14-5-in-D-Cabinet-in-Red-1-Piece-48-22-8445/320324795",
-      "penny_recon_url": "https://www.pennyrecon.com/item/1007712596/",
-      "image": "https://images.thdstatic.com/productImages/59c8271c-b530-4cc3-aa36-648cb2d50bca/svn/red-milwaukee-modular-tool-storage-systems-48-22-8445-64_1000.jpg",
       "source_name": "Penny Recon",
       "notes": "Penny Recon public watchlist record. Its feed provides retail price and report activity, not a current scanned price or confirmation at Store #0568. Verify the exact SKU and register price."
     },
@@ -2488,7 +2460,7 @@
         "TN": 1
       },
       "texas_reports": 1,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "high",
       "score": 0.1,
       "source_count": 1,
@@ -2519,7 +2491,7 @@
         "CA": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "high",
       "score": 0.1,
       "source_count": 2,
@@ -2587,7 +2559,7 @@
         "CT": 1
       },
       "texas_reports": 2,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "high",
       "score": 0.1,
       "source_count": 1,
@@ -2907,7 +2879,7 @@
         "WI": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -3051,7 +3023,7 @@
         "FL": 2
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "medium",
       "score": 0.1,
       "source_count": 1,
@@ -3832,7 +3804,7 @@
         "NC": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -3860,7 +3832,7 @@
         "GA": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -3917,7 +3889,7 @@
         "MN": 1
       },
       "texas_reports": 0,
-      "report_tier": "active",
+      "report_tier": "fading",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7101,7 +7073,7 @@
         "TX": 1
       },
       "texas_reports": 1,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -7130,7 +7102,7 @@
         "TX": 1
       },
       "texas_reports": 1,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -17682,6 +17654,12 @@
     }
   ],
   "history": [
+    {
+      "date": "2026-12-30T14:40:18.096103+00:00",
+      "new_leads": 617,
+      "products_found": 617,
+      "status": "Penny Recon feed: 617 products; Home Depot scan unavailable: HTTP Error 403: Forbidden"
+    },
     {
       "date": "2026-12-29T14:37:35.848925+00:00",
       "new_leads": 617,
