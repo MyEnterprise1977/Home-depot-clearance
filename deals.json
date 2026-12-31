@@ -3,7 +3,7 @@
     "number": "0568",
     "address": "20131 N. I-45, Spring, TX 77373"
   },
-  "last_updated": "2026-12-30T14:40:18.096103+00:00",
+  "last_updated": "2026-12-31T14:40:35.532846+00:00",
   "items": [
     {
       "type": "penny",
@@ -24,7 +24,7 @@
       "texas_reports": 0,
       "report_tier": "active",
       "likelihood": "medium",
-      "score": 20.5,
+      "score": 19.8,
       "source_count": 1,
       "verification": "national",
       "source": "https://www.homedepot.com/p/Milwaukee-Packout-19-5-in-W-x-14-7-in-H-x-14-5-in-D-Cabinet-in-Red-1-Piece-48-22-8445/320324795",
@@ -7044,7 +7044,7 @@
         "NY": 1
       },
       "texas_reports": 0,
-      "report_tier": "fading",
+      "report_tier": "stale",
       "likelihood": "low",
       "score": 0.1,
       "source_count": 1,
@@ -17654,6 +17654,12 @@
     }
   ],
   "history": [
+    {
+      "date": "2026-12-31T14:40:35.532846+00:00",
+      "new_leads": 617,
+      "products_found": 617,
+      "status": "Penny Recon feed: 617 products; Home Depot scan unavailable: HTTP Error 403: Forbidden"
+    },
     {
       "date": "2026-12-30T14:40:18.096103+00:00",
       "new_leads": 617,
