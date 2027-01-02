@@ -3,9 +3,15 @@
     "number": "0568",
     "address": "20131 N. I-45, Spring, TX 77373"
   },
-  "last_updated": "2027-01-01T14:39:27.096898+00:00",
+  "last_updated": "2027-01-02T14:24:11.504261+00:00",
   "items": [],
   "history": [
+    {
+      "date": "2027-01-02T14:24:11.504261+00:00",
+      "new_leads": 0,
+      "products_found": 0,
+      "status": "Penny Recon feed unavailable: HTTP Error 404: Not Found; Home Depot scan unavailable: HTTP Error 403: Forbidden"
+    },
     {
       "date": "2027-01-01T14:39:27.096898+00:00",
       "new_leads": 0,
